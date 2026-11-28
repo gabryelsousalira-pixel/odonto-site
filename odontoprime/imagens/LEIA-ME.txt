@@ -1,0 +1,1 @@
+Coloque aqui as fotos do cliente (logo.svg, hero.jpg, equipe1.jpg...) e aponte para elas no config.js, ex.: "imagens/hero.jpg".
